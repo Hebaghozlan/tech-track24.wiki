@@ -1,0 +1,8 @@
+> 1. [Valorant Tracker ](https://tracker.gg/valorant/profile/riot/asmr%20enjoyer%23333/agents?season=all)
+> 2. [Github Site](https://hebaghozlan.github.io/tech-track24/)
+> 3. [Excel Sheet Dataset](https://docs.google.com/spreadsheets/d/1TSX-4mh41BBGg5qMvAhQkJmElFDZ9G1cEOZVJ7-3Ies/edit?usp=sharing)
+> 4. [Figma Ontwerp](https://www.figma.com/file/qfRCk3XsBlFLYrGivwfVU0/DATA-VIZ?type=design&node-id=0%3A1&mode=design&t=ZhRucgy54P3TojLl-1) 
+> 5. [D3.js](https://d3js.org/d3.v6.min.js)
+> 6. [D3.js](https://d3js.org/)
+> 7. [Hulpmiddel](https://observablehq.com/@thetylerwolf/day-8-scatter-plot?collection=@thetylerwolf/25-days-of-d3)
+> 8. [Vercel App](https://vercel.com/)
