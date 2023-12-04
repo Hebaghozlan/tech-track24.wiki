@@ -13,3 +13,6 @@ Hier kan je de dataset van mijn account vinden op valorant tracker website: [Val
 
 # **Schets** 
 > Voor het eerste schets heb ik een grafiek  gemaakt met een x, y as met alle belangrijke data die ik er in de grafiek wil zien. Ik heb dat in Figma ontworpen. Een punt voor elke agent die laat zien de foto van de agent zien als je erop hovert.
+
+<img width="539" alt="ontwerp" src="https://github.com/Hebaghozlan/tech-track24/assets/94401320/1caf10e2-38d3-42ad-951d-6030ef1ef443">
+
