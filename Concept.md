@@ -8,4 +8,4 @@
 # **Dataset**
 > Voor dit idee heb ik besloten om te werken met de gegevens van de Valorant Tracker-website, namelijk "Agentnaam en afbeelding, Categorie van de agent, Hoeveel uur ik de agent heb gespeeld en hoeveel wedstrijden ik met deze agent heb gespeeld." Deze dataset heeft meer dan drie attributen, waarmee ik een grafiek kan maken en het interactief kan maken. Ik plan filters toe te voegen voor verschillende categorieën om de interactiviteit van de visualisatie te verbeteren.
 
-!<img width="960" alt="dataset" src="https://github.com/Hebaghozlan/tech-track24/assets/94401320/fd61e1a6-7153-4f64-a1c6-76bb8725f450">
+<img width="960" alt="dataset" src="https://github.com/Hebaghozlan/tech-track24/assets/94401320/fd61e1a6-7153-4f64-a1c6-76bb8725f450">
