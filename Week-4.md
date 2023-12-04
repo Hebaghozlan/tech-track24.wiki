@@ -1,4 +1,4 @@
 # **D3 & Javascript**
 > In mijn main.js heb ik allereerst de data als JSON ingevoegd. Vervolgens ben ik gestart met het verkennen van de manieren waarop ik een grafiek met twee assen kan creëren. Ik heb me verdiept in D3 en Javascript om een basis te leggen voor mijn data visualisatie.
 
-Na het inbrengen van de data, ben ik gaan experimenteren met D3-functionaliteiten om een grafiek te bouwen die de twee assen nauwkeurig weergeeft. Hierbij lag de nadruk op het begrijpen van de syntax en functionaliteiten van D3, en ik heb stap voor stap de benodigde code geïmplementeerd. Tijdens dit proces ben ik ook gestuit op uitdagingen, zoals het definiëren van schaalbereiken (ranges) en assen (het labelen ervan). 
+> Na het inbrengen van de data, ben ik gaan experimenteren met D3-functionaliteiten om een grafiek te bouwen die de twee assen nauwkeurig weergeeft. Hierbij lag de nadruk op het begrijpen van de syntax en functionaliteiten van D3, en ik heb stap voor stap de benodigde code geïmplementeerd. Tijdens dit proces ben ik ook gestuit op uitdagingen, zoals het definiëren van schaalbereiken (ranges) en assen (het labelen ervan). 
