@@ -1,0 +1,2 @@
+# **Code Verfijnen**
+> De afgelopen week stond in het teken van de laatste afwerkingen. Ik heb de code verfijnd, overbodige stukken verwijderd, gedetailleerde opmerkingen toegevoegd en de rest van de CSS aangepast om een gestroomlijnd en goed gedocumenteerd geheel te creëren. Na deze optimalisaties heb ik de code bijgewerkt op GitHub om het vervolgens via GitHub Pages online te publiceren. De resultaten zijn te bekijken op de volgende site: [Github Site](https://hebaghozlan.github.io/tech-track24/)
