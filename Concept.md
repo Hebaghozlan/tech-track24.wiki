@@ -8,4 +8,4 @@
 # **Dataset**
 > Voor dit idee heb ik besloten om te werken met de gegevens van de Valorant Tracker-website, namelijk "Agentnaam en afbeelding, Categorie van de agent, Hoeveel uur ik de agent heb gespeeld en hoeveel wedstrijden ik met deze agent heb gespeeld." Deze dataset heeft meer dan drie attributen, waarmee ik een grafiek kan maken en het interactief kan maken. Ik plan filters toe te voegen voor verschillende categorieën om de interactiviteit van de visualisatie te verbeteren.
 
-![Dataset](https://app.gemoo.com/share/image-annotation/590374705315155968?codeId=DW29mwJlEOb9e&origin=imageurlgenerator&card=590374703876509696)
+![images/dataset.png]
