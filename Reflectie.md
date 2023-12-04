@@ -1,4 +1,5 @@
-> 
+# **Reflectie**
+
 > Terugkijkend op dit datavisualisatieproject is het duidelijk dat de reis van concept tot implementatie een leerervaring was, gevuld met zowel uitdagingen als prestaties.
 
 > In eerste instantie vormde het beginpunt van het project een aanzienlijke hindernis. Onzekerheid over hoe te beginnen en de ontwikkelingsprocessen te structureren resulteerde in een langzamer start dan verwacht. Achteraf gezien had een meer uitgebreide planningsfase een sterker fundament kunnen leggen. Een belangrijke realisatie was het belang van vroegtijdige en zorgvuldige planning, vooral voor een project met meerdere complexe componenten zoals datavisualisatie en interactiviteit.
