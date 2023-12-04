@@ -7,5 +7,9 @@
 
 # **Dataset**
 > Voor dit idee heb ik besloten om te werken met de gegevens van de Valorant Tracker-website, namelijk "Agentnaam en afbeelding, Categorie van de agent, Hoeveel uur ik de agent heb gespeeld en hoeveel wedstrijden ik met deze agent heb gespeeld." Deze dataset heeft meer dan drie attributen, waarmee ik een grafiek kan maken en het interactief kan maken. Ik plan filters toe te voegen voor verschillende categorieën om de interactiviteit van de visualisatie te verbeteren.
+Hier kan je de dataset van mijn account vinden op valorant tracker website: [Valorant Tracker ](https://tracker.gg/valorant/profile/riot/asmr%20enjoyer%23333/agents?season=all)
 
 <img width="960" alt="dataset" src="https://github.com/Hebaghozlan/tech-track24/assets/94401320/fd61e1a6-7153-4f64-a1c6-76bb8725f450">
+
+# **Schets** 
+> Voor het eerste schets heb ik een grafiek  gemaakt met een x, y as met alle belangrijke data die ik er in de grafiek wil zien. Ik heb dat in Figma ontworpen. Een punt voor elke agent die laat zien de foto van de agent zien als je erop hovert.
