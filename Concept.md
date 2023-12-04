@@ -1,0 +1,3 @@
+# **Concept**
+
+> Aan het begin van dit jaar ben ik in de wereld van gaming en videospellen gedoken. Sinds maart 2023 speel ik het spel genaamd "Valorant", en dit bracht me op het idee om mijn project te baseren op de gegevens die ik heb verzameld tijdens het spelen van dit spel. Voor dit spel is er een website genaamd "Valorant Tracker" waar je gedetailleerde informatie kunt vinden over je gameplay, agent, wedstrijden, kills, winstverhouding en meer. 
