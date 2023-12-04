@@ -3,3 +3,6 @@
 
 > Daarna exporteerde ik deze data als een CSV-bestand en gebruikte ik een converter om het CSV-bestand naar een JSON-bestand om te zetten. Nadat ik dit had gedaan, kopieerde en plakte ik de data in een JSON-bestand in mijn code om het te gebruiken als mijn dataset. Hier is de link naar mijn JSON-bestand: 
 [valorant.json](https://github.com/Hebaghozlan/tech-track24/files/13550543/valorant.json)
+
+# **Boilerplate**
+> Gedurende deze week ben ik gestart met het aanmaken van de vereiste bestanden, zoals scripts, styles, images, enzovoort. Dit verliep vlot dankzij de boilerplate die het Tech Track GitHub ter beschikking stelde. Ik heb deze aangepast en vervolgens geëxporteerd naar GitHub, zodat het te allen tijde up-to-date kan blijven.
