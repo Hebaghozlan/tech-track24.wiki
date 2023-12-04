@@ -1,0 +1,10 @@
+> 
+> Terugkijkend op dit datavisualisatieproject is het duidelijk dat de reis van concept tot implementatie een leerervaring was, gevuld met zowel uitdagingen als prestaties.
+
+> In eerste instantie vormde het beginpunt van het project een aanzienlijke hindernis. Onzekerheid over hoe te beginnen en de ontwikkelingsprocessen te structureren resulteerde in een langzamer start dan verwacht. Achteraf gezien had een meer uitgebreide planningsfase een sterker fundament kunnen leggen. Een belangrijke realisatie was het belang van vroegtijdige en zorgvuldige planning, vooral voor een project met meerdere complexe componenten zoals datavisualisatie en interactiviteit.
+
+> Een andere mogelijkheid tot verbetering was de betrokkenheid bij beschikbare bronnen, zoals lessen en feedbacksessies. Het bijwonen hiervan had waardevolle begeleiding kunnen bieden en mogelijk de frustratie tijdens de ontwikkeling verminderd. Reguliere deelname aan lessen zou consistente feedback van instructeurs en medestudenten hebben mogelijk gemaakt, wat zou hebben geholpen bij het verfijnen van ideeën, het oplossen van problemen en het valideren van de richting van het project.
+
+> De frustratie die tijdens het project werd ervaren, was een aanzienlijke emotionele uitdaging. Op sommige momenten leek het op een strijd, vooral wanneer er bugs optraden of wanneer de visualisatie niet zoals verwacht werd weergegeven. Terugkijkend zou het gunstig zijn geweest om problemen systematischer aan te pakken, ze op te splitsen in kleinere, beheersbare taken. Daarnaast had het zoeken naar hulp ook kunnen helpen.
+
+> Maar ik kan wel zeggen dat ik veel heb geleerd tijdens dit project. Ik ben gegroeid in het schrijven van code en begin het belang van JavaScript op een hoger niveau te begrijpen. Hoewel ik altijd meer van het schrijven van CSS en HTML heb gehouden dan van Java, was het toch een uitdaging vanwege de Java en D3-componenten van de visualisatie. Toch was het een bevredigend moment toen ik de resultaten zag van een werkende datavisualisatie.
