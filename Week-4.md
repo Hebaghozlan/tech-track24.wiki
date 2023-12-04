@@ -9,4 +9,4 @@
 
 > Naast het ontwikkelen van de grafiek met D3 en Javascript, rees de vraag hoe ik de filterfunctie effectief kon laten werken. Dit stadium van mijn project bracht uitdagingen met zich mee, en ik heb mijn aanpak verfijnd door het werk van andere studenten te bestuderen en van hun implementaties te leren. Het onderzoeken van verschillende benaderingen heeft mijn begrip van de filterfunctionaliteit vergroot en me in staat gesteld deze succesvol in mijn opdracht te integreren.
 
-Ik heb geëxperimenteerd met verschillende methoden om de filters nauwkeurig te laten werken en heb mijn code aangepast om ervoor te zorgen dat gebruikers gemakkelijk tussen verschillende categorieën kunnen schakelen.
+> Ik heb geëxperimenteerd met verschillende methoden om de filters nauwkeurig te laten werken en heb mijn code aangepast om ervoor te zorgen dat gebruikers gemakkelijk tussen verschillende categorieën kunnen schakelen.
