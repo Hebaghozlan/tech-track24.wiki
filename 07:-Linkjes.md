@@ -6,3 +6,4 @@
 > 6. [D3.js](https://d3js.org/)
 > 7. [Hulpmiddel](https://observablehq.com/@thetylerwolf/day-8-scatter-plot?collection=@thetylerwolf/25-days-of-d3)
 > 8. [Vercel App](https://vercel.com/)
+> 9. [Netlify App](https://app.netlify.com/)
