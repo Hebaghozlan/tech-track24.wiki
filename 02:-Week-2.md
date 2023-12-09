@@ -1,7 +1,7 @@
 # **Dataset**
 > Om de data van de Valorant Tracker te gebruiken, moest ik toegang krijgen tot de API. Ik heb de website gevraagd om toestemming om deze API te gebruiken voor mijn schoolopdracht als student, zonder commercieel gebruik. Helaas heb ik geen antwoord ontvangen; het bericht luidde: "Your application for production use has been received and is awaiting review." Vervolgens besloot ik de data handmatig in een Excel-bestand in te voeren, wat niet al te tijdrovend was omdat ik slechts enkele gegevens nodig had. Hier is de link naar mijn Excel-bestand: [Excel Sheet Dataset](https://docs.google.com/spreadsheets/d/1TSX-4mh41BBGg5qMvAhQkJmElFDZ9G1cEOZVJ7-3Ies/edit?usp=sharing)
 
-> Daarna exporteerde ik deze data als een CSV-bestand en gebruikte ik een converter om het CSV-bestand naar een JSON-bestand om te zetten. Nadat ik dit had gedaan, kopieerde en plakte ik de data in een JSON-bestand in mijn code om het te gebruiken als mijn dataset. Hier is de link naar mijn JSON-bestand: 
+> Daarna exporteerde ik deze data als een CSV-bestand en gebruikte ik een converter om het CSV-bestand naar een JSON-bestand om te zetten. Nadat ik dit had gedaan, kopieerde en plakte ik de data in een JSON-bestand in mijn code om het te gebruiken als mijn dataset. De gegevens die ik heb gebruikt, zijn niet bijgewerkt omdat ik nog steeds aan het gamen ben en mijn gegevens niet direct konden worden vernieuwd (ik moet de JSON handmatig bijwerken). Daarom gaan de gegevens slechts tot 4 december. Alles na 4 december is niet inbegrepen. Hier is de link naar mijn JSON-bestand: 
 [valorant.json](https://github.com/Hebaghozlan/tech-track24/files/13550543/valorant.json)
 
 # **Boilerplate**
